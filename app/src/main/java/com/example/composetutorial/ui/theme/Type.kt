@@ -1,10 +1,14 @@
 package com.example.composetutorial.ui.theme
 
 import androidx.compose.material3.Typography
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
+import com.example.composetutorial.R
 
 // Set of Material typography styles to start with
 val Typography = Typography(
@@ -32,3 +36,15 @@ val Typography = Typography(
     )
     */
 )
+val NexaHeavy = FontFamily(
+    Font(R.font.nexa_light, FontWeight.Normal),
+    Font(R.font.nexa_heavy, FontWeight.Bold)
+)
+val Typography.customTitle: TextStyle
+    @Composable
+    get() {
+        return TextStyle(fontSize = 20.sp,
+            fontWeight = FontWeight.Bold,
+            fontFamily = NexaHeavy,
+            color = Color.Black)
+    }

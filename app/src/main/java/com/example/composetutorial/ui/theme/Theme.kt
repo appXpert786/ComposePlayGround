@@ -10,6 +10,10 @@ import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.Font
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import com.example.composetutorial.R
 
 private val DarkColorScheme = darkColorScheme(
     primary = Purple80,
@@ -56,3 +60,21 @@ fun ComposeTutorialTheme(
         content = content
     )
 }
+val PoppinsBold = FontFamily(
+    Font(R.font.poppins_bold)
+)
+val PoppinsMedium = FontFamily(
+    Font(R.font.poppins_medium)
+)
+val PoppinsRegular = FontFamily(
+    Font(R.font.poppins_regular)
+)
+val PoppinsSemibold = FontFamily(
+    Font(R.font.poppins_semibold)
+)
+val Poppins = FontFamily(
+    Font(R.font.poppins_regular, weight = FontWeight.Normal),
+    Font(R.font.poppins_medium, weight = FontWeight.Medium),
+    Font(R.font.poppins_semibold, weight = FontWeight.SemiBold),
+    Font(R.font.poppins_bold, weight = FontWeight.Bold)
+)
